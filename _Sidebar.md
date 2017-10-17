@@ -1,1 +1,1 @@
-Words!
+Custom Sidebar
